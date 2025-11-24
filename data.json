@@ -1,0 +1,302 @@
+[
+  {
+    "data_criacao": "2009",
+    "descricao": "Linguagem de programação compilada, tipada estaticamente, desenvolvida pelo Google, focada em simplicidade, eficiência e concorrência.",
+    "link": "https://go.dev/",
+    "nome": "Go (Golang)",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "backend",
+      "concorrência"
+    ]
+  },
+  {
+    "data_criacao": "2010",
+    "descricao": "Ambiente de execução de JavaScript open-source e cross-platform, que permite a execução de código JavaScript no lado do servidor.",
+    "link": "https://nodejs.org/",
+    "nome": "Node.js",
+    "tags": [
+      "runtime",
+      "backend",
+      "assíncrono",
+      "ecossistema JavaScript"
+    ]
+  },
+  {
+    "data_criacao": "2012",
+    "descricao": "Superset de JavaScript que adiciona tipagem estática opcional, compilando para JavaScript puro. Melhora a escalabilidade e manutenção do código.",
+    "link": "https://www.typescriptlang.org/",
+    "nome": "TypeScript",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend",
+      "tipagem estática"
+    ]
+  },
+  {
+    "data_criacao": "2005",
+    "descricao": "Sistema de gerenciamento de contêineres que facilita a implantação, escala e gerenciamento de aplicações em ambientes distribuídos.",
+    "link": "https://www.docker.com/",
+    "nome": "Docker",
+    "tags": [
+      "devops",
+      "containerização",
+      "virtualização",
+      "ferramenta"
+    ]
+  },
+  {
+    "data_criacao": "2014",
+    "descricao": "Linguagem de programação de sistemas que se concentra em segurança, velocidade e concorrência, garantindo segurança de memória sem garbage collector.",
+    "link": "https://www.rust-lang.org/",
+    "nome": "Rust",
+    "tags": [
+      "linguagem de programação",
+      "performance",
+      "sistemas",
+      "webassembly"
+    ]
+  },
+  {
+    "data_criacao": "2014",
+    "descricao": "Sistema open-source para automação da implantação, dimensionamento e gerenciamento de aplicações em contêineres.",
+    "link": "https://kubernetes.io/",
+    "nome": "Kubernetes (K8s)",
+    "tags": [
+      "orquestração de contêineres",
+      "devops",
+      "nuvem",
+      "infraestrutura"
+    ]
+  },
+  {
+    "data_criacao": "2009",
+    "descricao": "Linguagem de programação multiplataforma, orientada a objetos, que roda na JVM e é totalmente interoperável com Java, sendo a linguagem preferida para Android.",
+    "link": "https://kotlinlang.org/",
+    "nome": "Kotlin",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "backend",
+      "jvm"
+    ]
+  },
+  {
+    "data_criacao": "1996",
+    "descricao": "Sistema de gerenciamento de banco de dados objeto-relacional poderoso, open-source e focado em conformidade com padrões e extensibilidade.",
+    "link": "https://www.postgresql.org/",
+    "nome": "PostgreSQL",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "open source",
+      "sql"
+    ]
+  },
+  {
+    "data_criacao": "2009",
+    "descricao": "Banco de dados NoSQL baseado em documentos, projetado para escalabilidade e desenvolvimento ágil de aplicações.",
+    "link": "https://www.mongodb.com/",
+    "nome": "MongoDB",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documento",
+      "escalabilidade"
+    ]
+  },
+  {
+    "data_criacao": "2012",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar infraestruturas de nuvem usando arquivos de configuração declarativos.",
+    "link": "https://www.terraform.io/",
+    "nome": "Terraform",
+    "tags": [
+      "devops",
+      "iac",
+      "nuvem",
+      "automação"
+    ]
+  },
+  {
+    "data_criacao": "2009",
+    "descricao": "Estrutura de desenvolvimento web completa para Python, que enfatiza a reutilização de componentes e o desenvolvimento rápido.",
+    "link": "https://www.djangoproject.com/",
+    "nome": "Django",
+    "tags": [
+      "framework",
+      "backend",
+      "python",
+      "fullstack"
+    ]
+  },
+  {
+    "data_criacao": "2004",
+    "descricao": "Framework de código aberto para Java, projetado para facilitar a criação de aplicações empresariais e microserviços.",
+    "link": "https://spring.io/projects/spring-boot",
+    "nome": "Spring Boot",
+    "tags": [
+      "framework",
+      "backend",
+      "java",
+      "microserviços"
+    ]
+  },
+  {
+    "data_criacao": "2013",
+    "descricao": "Framework front-end de código aberto baseado em componentes, usado para construir interfaces de usuário escaláveis e de página única (SPAs).",
+    "link": "https://vuejs.org/",
+    "nome": "Vue.js",
+    "tags": [
+      "framework",
+      "frontend",
+      "javascript",
+      "interface de usuário"
+    ]
+  },
+  {
+    "data_criacao": "2016",
+    "descricao": "Framework de desenvolvimento web baseado em React que habilita renderização no lado do servidor (SSR) e geração de sites estáticos.",
+    "link": "https://nextjs.org/",
+    "nome": "Next.js",
+    "tags": [
+      "framework",
+      "fullstack",
+      "react",
+      "ssr"
+    ]
+  },
+  {
+    "data_criacao": "2009",
+    "descricao": "Sistema de armazenamento de estrutura de dados em memória, de código aberto, usado como cache, message broker e banco de dados.",
+    "link": "https://redis.io/",
+    "nome": "Redis",
+    "tags": [
+      "banco de dados",
+      "key-value",
+      "cache",
+      "mensageria"
+    ]
+  },
+  {
+    "data_criacao": "2018",
+    "descricao": "Plataforma de CI/CD nativa do GitHub, permitindo automatizar fluxos de trabalho de desenvolvimento diretamente no repositório.",
+    "link": "https://github.com/features/actions",
+    "nome": "GitHub Actions",
+    "tags": [
+      "ci/cd",
+      "devops",
+      "automação",
+      "ferramenta"
+    ]
+  },
+  {
+    "data_criacao": "2012",
+    "descricao": "Linguagem de programação compilada desenvolvida pela Apple para o desenvolvimento de aplicativos iOS, macOS, watchOS e tvOS.",
+    "link": "https://www.swift.org/",
+    "nome": "Swift",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple",
+      "frontend"
+    ]
+  },
+  {
+    "data_criacao": "2016",
+    "descricao": "Compilador de componentes que converte o código declarativo em código Vanilla JavaScript eficiente, focando em performance sem o uso de um Virtual DOM.",
+    "link": "https://svelte.dev/",
+    "nome": "Svelte",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "performance"
+    ]
+  },
+  {
+    "data_criacao": "2015",
+    "descricao": "Linguagem de consulta e manipulação de dados para APIs, permitindo que o cliente solicite exatamente os dados de que precisa.",
+    "link": "https://graphql.org/",
+    "nome": "GraphQL",
+    "tags": [
+      "linguagem de consulta",
+      "api",
+      "backend",
+      "arquitetura"
+    ]
+  },
+  {
+    "data_criacao": "2011",
+    "descricao": "Framework de desenvolvimento web em PHP com uma sintaxe elegante, focada em produtividade e facilidade de uso.",
+    "link": "https://laravel.com/",
+    "nome": "Laravel",
+    "tags": [
+      "framework",
+      "backend",
+      "php",
+      "mvc"
+    ]
+  },
+  {
+    "data_criacao": "2016",
+    "descricao": "Serviço de computação em nuvem que oferece recursos escaláveis e flexíveis, sendo o provedor de nuvem dominante do mercado.",
+    "link": "https://aws.amazon.com/",
+    "nome": "Amazon Web Services (AWS)",
+    "tags": [
+      "nuvem",
+      "infraestrutura",
+      "plataforma",
+      "serviços web"
+    ]
+  },
+  {
+    "data_criacao": "2007",
+    "descricao": "Plataforma de streaming distribuída de código aberto, desenvolvida pela Apache, projetada para lidar com feeds de dados em tempo real.",
+    "link": "https://kafka.apache.org/",
+    "nome": "Apache Kafka",
+    "tags": [
+      "streaming de dados",
+      "mensageria",
+      "big data",
+      "backend"
+    ]
+  },
+  {
+    "data_criacao": "2000",
+    "descricao": "Linguagem de programação desenvolvida pela Microsoft, parte do ecossistema .NET, conhecida por sua orientação a objetos e tipagem forte.",
+    "link": "https://dotnet.microsoft.com/languages/csharp",
+    "nome": "C#",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      ".net",
+      "enterprise"
+    ]
+  },
+  {
+    "data_criacao": "2008",
+    "descricao": "Um sistema de controle de versão distribuído de código aberto, desenvolvido para lidar com projetos pequenos e muito grandes com velocidade e eficiência.",
+    "link": "https://git-scm.com/",
+    "nome": "Git",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "colaboração",
+      "devops"
+    ]
+  },
+  {
+    "data_criacao": "2014",
+    "descricao": "Linguagem de programação orientada a contratos para escrever smart contracts em plataformas blockchain, como Ethereum.",
+    "link": "https://docs.soliditylang.org/",
+    "nome": "Solidity",
+    "tags": [
+      "linguagem de programação",
+      "blockchain",
+      "smart contracts",
+      "web3"
+    ]
+  }
+]
